@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Swiper demo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css" />
+
+</head>
+
+<body>
+    <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide">
+                <div class="card4 w-100 ">
+                    <div class="review-parent d-flex justify-content-between">
+                        <div class="img-flex d-flex align-items-center">
+                            <img width="50" height="50" class="first-review" src="./assets/images/svg/first-review.svg"
+                                alt="first-review">
+                            <div>
+                                <h4 class="viezh mb-0 fw-medium">Viezh Robert</h4>
+                                <p class="poland mb-0 fw-normal">Warsaw, Poland</p>
+                            </div>
+                        </div>
+                        <div class="rate-parent d-flex align-items-center">
+                            <p class="num mb-0 fw-normal">4.5</p>
+                            <img width="16" height="16" class="rate" src="./assets/images/svg/rate.svg" alt="rate">
+                        </div>
+                    </div>
+                    <p class="wow mb-0 fw-normal">“Wow... I am very happy to use this VPN, it turned out to be more than
+                        my
+                        expectations and so far there have been no problems. LaslesVPN always the best”.</p>
+                </div>
+            </div>
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+
+    <script>
+        var swiper = new Swiper('.mySwiper', {
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+        });
+    </script>
+</body>
+
+</html>

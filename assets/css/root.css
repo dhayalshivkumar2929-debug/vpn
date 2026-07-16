@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+
+
+:root {
+    --black-color: #000000;
+    --white-color: #FFFFFF;
+    --fs-custom-12: 12px;
+    --fs-custom-14: 14px;
+    --fs-custom-16: 16px;
+    --fs-custom-18: 18px;
+    --fs-custom-20: 20px;
+    --fs-custom-24: 24px;
+    --fs-custom-25: 25px;
+    --fs-custom-35: 35px;
+    --fs-custom-36: 36px;
+    --fs-custom-48: 48px;
+    --fs-custom-50: 50px;
+    --fs-custom-20: 20px;
+    --ff: "Rubik", sans-serif;
+    --opacity: 60%;
+}
